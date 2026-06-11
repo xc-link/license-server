@@ -37,7 +37,7 @@
 
   <ItemGroup>
     <PackageReference Include="Cryptolens.Licensing.CrossPlatform" Version="4.0.34" />
-    <PackageReference Include="MessagePack" Version="2.2.85" />
+    <PackageReference Include="MessagePack" Version="2.5.301" />
     <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
     <PackageReference Include="System.ServiceProcess.ServiceController" Version="5.0.0" />
   </ItemGroup>
@@ -55,7 +55,7 @@
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net5.0'">
     <PackageReference Include="MessagePack">
-      <Version>2.2.85</Version>
+      <Version>2.5.301</Version>
     </PackageReference>
   </ItemGroup>
 
